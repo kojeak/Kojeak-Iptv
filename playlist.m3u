@@ -1,27 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TVR1.ro" tvg-name="TVR 1" tvg-logo="" group-title="Romania TV",TVR 1
-https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/chunklist_b5160000.m3u8
-#EXTINF:-1 tvg-id="TVR2.ro" tvg-name="TVR 2" tvg-logo="" group-title="Romania TV",TVR 2
-https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist_b5160000.m3u8
-#EXTINF:-1 tvg-id="TVR3.ro" tvg-name="TVR 3" tvg-logo="" group-title="Romania TV",TVR 3
-https://tvr-tvr3.cdn.zitec.com/live/tvr3/main.m3u8
-#EXTINF:-1 tvg-id="TVRInternational.ro" tvg-name="TVR International" tvg-logo="" group-title="Romania TV",TVR International
-https://tvr-tvri.cdn.zitec.com/live/tvri/main.m3u8
-#EXTINF:-1 tvg-id="TVRCultural.ro" tvg-name="TVR Cultural" tvg-logo="" group-title="Romania TV",TVR Cultural
-https://tvr-tvrcultural.cdn.zitec.com/live/tvrcultural/main.m3u8
 #EXTINF:-1 tvg-id="TVRInfo.ro" tvg-name="TVR Info" tvg-logo="" group-title="Romania News",TVR Info
 https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Digi24.ro" tvg-name="Digi24" tvg-logo="" group-title="Romania News",Digi24
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
-#EXTINF:-1 tvg-id="RomaniaTV.ro" tvg-name="Romania TV" tvg-logo="" group-title="Romania News",Romania TV
-https://livestream.romaniatv.net/clients/romaniatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro" tvg-name="Antena 3 CNN" tvg-logo="" group-title="Romania News",Antena 3 CNN
 https://live3vox.antenaplay.ro/a3free/a3free.m3u8
-#EXTINF:-1 tvg-id="TVRSport.ro" tvg-name="TVR Sport" tvg-logo="" group-title="Sports",TVR Sport
-https://tvr-tvrsport.cdn.zitec.com/live/tvrsport/main.m3u8
-#EXTINF:-1 tvg-id="TVRFolclor.ro" tvg-name="TVR Folclor" tvg-logo="" group-title="Music",TVR Folclor
-https://tvr-tvrfolclor.cdn.zitec.com/live/tvrfolclor/main.m3u8
-#EXTINF:-1 tvg-id="TVRCluj.ro" tvg-name="TVR Cluj" tvg-logo="" group-title="Romania Regional",TVR Cluj
-https://tvr-tvrcluj.cdn.zitec.com/live/tvrcluj/main.m3u8
 #EXTINF:-1 tvg-id="BBB" tvg-name="Big Buck Bunny" tvg-logo="" group-title="Kids",Big Buck Bunny
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
